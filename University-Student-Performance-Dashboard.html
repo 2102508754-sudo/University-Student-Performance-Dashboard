@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            This is jaidev
+        </title>
+        <meta>
+        
+        </meta>
+        <style>
+            *{
+                font-family: sans-serif;
+                text-align: center;
+            }
+            h1{
+                font-size: 35px;
+                font-weight: bold;
+                color: rgb(0, 0, 160);
+            }
+            th, td{
+                border: 1px solid black;
+                border-collapse: collapse;
+                margin: auto;
+                padding: 10px;
+            }
+            #o{
+                width :800px;
+                border: 1px solid black;
+                border-collapse: collapse;
+                margin: auto;
+                padding: 10px;
+            }
+            #i{
+                width:600px;
+                height:50px;
+                border: 1px solid black;
+                border-collapse: collapse;
+                margin: auto;
+            }
+            caption{
+                color: rgb(0, 0, 160);
+                text-align: center;
+                font-weight: bold;
+                font-size: 20px;
+                padding:10px;
+            }
+            .blue{
+                background-color:rgb(232, 245, 250);
+            }
+            .bold{
+                font-weight:bold;
+            }
+            .green{
+               background-color:rgb(201, 247, 193);
+            }
+            table{
+                box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+            }
+        </style>
+    </head>
+    <body>
+        <h1><u>University Student Performance Dashboard</u></h1>
+        <table id="o">
+            <caption >
+                Department Report - 2025
+            </caption>
+            <thead style="background-color:rgb(2, 118, 181);color: white;">
+                <th>DEPARTMENT</th>
+                <th>STUDENT NAME</th>
+                <th>MARKS(OUT OF 100)</th>
+                <th>GRADE</th>
+            </thead>
+            <tbody>
+                <tr class="green">
+                    <td class="bold" rowspan="3" style="background-color:white">Computer Science</td>
+                    <td class="bold" >Adarsh</td>
+                    <td class="bold" >95</td>
+                    <td class="bold" >A+</td>
+                </tr>
+                <tr class="blue">
+                    <td>Riya</td>
+                    <td>89</td>
+                    <td>A</td>
+                </tr>
+                <tr class="green">
+                    <td class="bold" >Sam</td>
+                    <td class="bold" >92</td>
+                    <td class="bold" >A+</td>
+                </tr>
+                <tr class="blue">
+                    <td rowspan="2"  class="bold" >Mechanical</td>
+                    <td>Aarav</td>
+                    <td>85</td>
+                    <td>B+</td>
+                </tr>
+                <tr>
+                    <td>Sneha</td>
+                    <td>88</td>
+                    <td>A</td>
+                </tr>
+                <tr  class="blue"><td colspan="4">
+                    <table id="i" style="height: 50px; padding:0px 0px">
+                        <caption>
+                            Extra Activities
+                        </caption>
+                        <thead style="background-color:rgb(217, 237, 255)">
+                            <th>Event Name</th>
+                            <th>Participation Year</th>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td  class="blue">Coding Competition</td>
+                                <td>2024</td>
+                            </tr>
+                            <tr style="background-color:white">
+                                <td>Hackathon</td>
+                                <td>2025</td>
+                            </tr>
+                            <tr>
+                                <td  class="blue">Cultural Fest</td>
+                                <td>2023</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+                </tr>
+                <tr style="background-color:rgb(203, 239, 247);">
+                    <td colspan="2"></td>
+                    <td><b>89.8</b></td>
+                    <td><b>Average Marks</b></td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>
